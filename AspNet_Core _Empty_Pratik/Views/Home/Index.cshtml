@@ -1,0 +1,14 @@
+﻿@model AspNet_Core_Empty_Pratik.Models.HelloModel
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Anasayfa";
+}
+
+<section>
+    <h2>@Model.Message</h2>
+    <p>Sunucu zamanı: <strong>@Model.Time</strong></p>
+    <p>
+        Bu sayfa, <em>Controller → Action → View</em> akışını ve
+        <code>wwwroot</code> altındaki statik dosyaları göstermeye hazırdır.
+    </p>
+</section>

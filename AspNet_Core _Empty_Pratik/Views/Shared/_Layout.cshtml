@@ -1,0 +1,29 @@
+﻿@*
+  Basit bir layout: tüm sayfalar bu şablonu kullanabilir.
+  Views/_ViewStart.cshtml eklemeden de View içinde Layout'u ayarlayacağız.
+*@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MVC Proje Pratik</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="container">
+        <h1>MVC Proje Pratik</h1>
+        <nav>
+            <a href="/">Ana Sayfa</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        @RenderBody()
+    </main>
+
+    <footer class="container footer">
+        <small>© @DateTime.Now.Year MVC Proje Pratik</small>
+    </footer>
+</body>
+</html>
